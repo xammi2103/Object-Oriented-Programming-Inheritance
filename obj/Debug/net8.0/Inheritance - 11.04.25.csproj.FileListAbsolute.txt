@@ -1,0 +1,14 @@
+C:\Users\user\Desktop\OOP\Inheritance - 11.04.25\bin\Debug\net8.0\Inheritance - 11.04.25.exe
+C:\Users\user\Desktop\OOP\Inheritance - 11.04.25\bin\Debug\net8.0\Inheritance - 11.04.25.deps.json
+C:\Users\user\Desktop\OOP\Inheritance - 11.04.25\bin\Debug\net8.0\Inheritance - 11.04.25.runtimeconfig.json
+C:\Users\user\Desktop\OOP\Inheritance - 11.04.25\bin\Debug\net8.0\Inheritance - 11.04.25.dll
+C:\Users\user\Desktop\OOP\Inheritance - 11.04.25\bin\Debug\net8.0\Inheritance - 11.04.25.pdb
+C:\Users\user\Desktop\OOP\Inheritance - 11.04.25\obj\Debug\net8.0\Inheritance - 11.04.25.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\OOP\Inheritance - 11.04.25\obj\Debug\net8.0\Inheritance - 11.04.25.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\OOP\Inheritance - 11.04.25\obj\Debug\net8.0\Inheritance - 11.04.25.AssemblyInfo.cs
+C:\Users\user\Desktop\OOP\Inheritance - 11.04.25\obj\Debug\net8.0\Inheritance - 11.04.25.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\OOP\Inheritance - 11.04.25\obj\Debug\net8.0\Inheritance - 11.04.25.dll
+C:\Users\user\Desktop\OOP\Inheritance - 11.04.25\obj\Debug\net8.0\refint\Inheritance - 11.04.25.dll
+C:\Users\user\Desktop\OOP\Inheritance - 11.04.25\obj\Debug\net8.0\Inheritance - 11.04.25.pdb
+C:\Users\user\Desktop\OOP\Inheritance - 11.04.25\obj\Debug\net8.0\Inheritance - 11.04.25.genruntimeconfig.cache
+C:\Users\user\Desktop\OOP\Inheritance - 11.04.25\obj\Debug\net8.0\ref\Inheritance - 11.04.25.dll
